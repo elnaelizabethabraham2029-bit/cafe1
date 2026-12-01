@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu | Sunday & Sage</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h2 class="logo">Sunday & Sage.</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="page-heading">
+        <h1>Our Delicious Menu</h1>
+        <p>Freshly prepared, specially made for you.</p>
+    </section>
+
+    <section class="menu-section">
+
+        <div class="filters">
+            <button onclick="filterMenu('all')">All</button>
+            <button onclick="filterMenu('coffee')">Coffee</button>
+            <button onclick="filterMenu('food')">Food</button>
+            <button onclick="filterMenu('dessert')">Desserts</button>
+        </div>
+
+        <div class="menu-items">
+
+            <div class="menu-card" data-category="coffee">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600">
+                <h3>Iced Latte</h3>
+                <p>Cold coffee with creamy milk</p>
+                <h4>₹180</h4>
+            </div>
+
+            <div class="menu-card" data-category="coffee">
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600">
+                <h3>Cappuccino</h3>
+                <p>Classic espresso with milk foam</p>
+                <h4>₹160</h4>
+            </div>
+
+            <div class="menu-card" data-category="food">
+                <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600">
+                <h3>Avocado Toast</h3>
+                <p>Fresh toast with avocado</p>
+                <h4>₹240</h4>
+            </div>
+
+            <div class="menu-card" data-category="food">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600">
+                <h3>Healthy Salad</h3>
+                <p>Fresh vegetables and greens</p>
+                <h4>₹260</h4>
+            </div>
+
+            <div class="menu-card" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600">
+                <h3>Chocolate Cake</h3>
+                <p>Rich and delicious chocolate cake</p>
+                <h4>₹190</h4>
+            </div>
+
+            <div class="menu-card" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=600">
+                <h3>Butter Croissant</h3>
+                <p>Freshly baked buttery pastry</p>
+                <h4>₹130</h4>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Sunday & Sage Cafe</p>
+    </footer>
+
+</body>
+</html>

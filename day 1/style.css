@@ -1,0 +1,346 @@
+
+/* Basic styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f4ed;
+    color: #282d24;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: white;
+}
+
+.logo {
+    color: #435442;
+    font-size: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #282d24;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #829477;
+}
+
+/* Home page */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 8%;
+    background-color: #dce3d4;
+    gap: 40px;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.small-title {
+    color: #78866e;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    width: 45%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background-color: #435442;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #667b60;
+}
+
+/* About section */
+
+.about {
+    text-align: center;
+    padding: 70px 15%;
+    background-color: white;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #666;
+    line-height: 1.8;
+}
+
+/* Featured section */
+
+.featured {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.featured h2 {
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+    width: 33.33%;
+    padding-bottom: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px;
+}
+
+.card p {
+    color: #777;
+}
+
+/* Menu and contact headings */
+
+.page-heading {
+    text-align: center;
+    padding: 75px 20px;
+    background-color: #dce3d4;
+}
+
+.page-heading h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+/* Menu page */
+
+.menu-section {
+    padding: 60px 8%;
+}
+
+.filters {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.filters button {
+    padding: 12px 22px;
+    margin: 5px;
+    border: 1px solid #435442;
+    background: white;
+    color: #435442;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.filters button:hover {
+    background-color: #435442;
+    color: white;
+}
+
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.menu-card {
+    background-color: white;
+    padding-bottom: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.menu-card h3,
+.menu-card p,
+.menu-card h4 {
+    margin: 12px 15px;
+}
+
+.menu-card p {
+    color: #777;
+}
+
+.menu-card h4 {
+    color: #435442;
+}
+
+/* Contact page */
+
+.contact-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 70px 10%;
+    background-color: white;
+}
+
+.contact-info,
+.booking-form {
+    width: 50%;
+}
+
+.contact-info h2,
+.booking-form h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.booking-form {
+    background-color: #f7f4ed;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.booking-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.booking-form label {
+    margin-top: 12px;
+    margin-bottom: 7px;
+}
+
+.booking-form input,
+.booking-form select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.booking-form button {
+    margin-top: 20px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #282d24;
+    color: white;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .menu-items {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-section {
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .booking-form {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .menu-items {
+        grid-template-columns: 1fr;
+    }
+}

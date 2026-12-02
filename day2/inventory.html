@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory | Manage Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>INVENTORY<span>.</span></h2>
+    <p class="menu-title">MENU</p>
+    <a href="index.html">⌂ Dashboard</a>
+    <a class="active" href="inventory.html">▤ Inventory</a>
+    <div class="sidebar-bottom">Your business, organized.</div>
+</div>
+
+<div class="main">
+    <header>
+        <div>
+            <h1>Manage Inventory</h1>
+            <p>Add, update and organize your products.</p>
+        </div>
+        <div class="profile">Admin ✦</div>
+    </header>
+
+    <section class="panel">
+        <div class="panel-heading">
+            <div>
+                <h2>All Products</h2>
+                <p>Keep track of your stock</p>
+            </div>
+            <button class="add-btn" onclick="showForm()">+ Add Product</button>
+        </div>
+
+        <div class="tools">
+            <input type="text" id="searchInput"
+            placeholder="Search products..." oninput="displayProducts()">
+
+            <select id="categoryFilter" onchange="displayProducts()">
+                <option value="all">All Categories</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Food">Food</option>
+                <option value="Others">Others</option>
+            </select>
+        </div>
+
+        <div id="productForm" class="form-box" style="display:none">
+            <h3 id="formTitle">Add New Product</h3>
+
+            <input type="text" id="productName" placeholder="Product Name">
+
+            <select id="productCategory">
+                <option value="Electronics">Electronics</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Food">Food</option>
+                <option value="Others">Others</option>
+            </select>
+
+            <input type="number" id="productPrice" placeholder="Price (₹)" min="0">
+            <input type="number" id="productQuantity" placeholder="Quantity" min="0">
+
+            <div class="form-actions">
+                <button class="add-btn" onclick="saveProduct()">Save Product</button>
+                <button class="cancel-btn" onclick="hideForm()">Cancel</button>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="inventoryTable"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer>© 2026 Inventory Management · Made with care ✦</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

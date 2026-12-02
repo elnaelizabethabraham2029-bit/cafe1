@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>INVENTORY<span>.</span></h2>
+    <p class="menu-title">MENU</p>
+    <a class="active" href="index.html">⌂ Dashboard</a>
+    <a href="inventory.html">▤ Inventory</a>
+    <div class="sidebar-bottom">Your business, organized.</div>
+</div>
+
+<div class="main">
+    <header>
+        <div>
+            <h1>Dashboard</h1>
+            <p>Welcome back! Here's your inventory overview.</p>
+        </div>
+        <div class="profile">Admin ✦</div>
+    </header>
+
+    <section class="stats">
+        <div class="stat-card">
+            <p>Total Products</p>
+            <h2 id="totalProducts">0</h2>
+            <span>Products in inventory</span>
+        </div>
+        <div class="stat-card">
+            <p>Total Stock</p>
+            <h2 id="totalStock">0</h2>
+            <span>Units available</span>
+        </div>
+        <div class="stat-card">
+            <p>Stock Value</p>
+            <h2 id="stockValue">₹0</h2>
+            <span>Total inventory value</span>
+        </div>
+        <div class="stat-card warning">
+            <p>Low Stock</p>
+            <h2 id="lowStock">0</h2>
+            <span>Products need attention</span>
+        </div>
+    </section>
+
+    <section class="panel">
+        <div class="panel-heading">
+            <div>
+                <h2>Recent Products</h2>
+                <p>Your latest inventory items</p>
+            </div>
+            <a class="add-btn" href="inventory.html">+ Manage Inventory</a>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="dashboardTable"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer>© 2026 Inventory Management · Made with care ✦</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
